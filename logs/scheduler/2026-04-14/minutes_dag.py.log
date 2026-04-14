@@ -1,0 +1,49 @@
+[2026-04-14T11:10:33.975+0000] {processor.py:161} INFO - Started process (PID=50) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:10:33.976+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:10:33.978+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:10:33.978+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:10:33.995+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:10:34.212+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:10:34.211+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:10:34.259+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:10:34.259+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:09:00+00:00, run_after=2026-04-14 11:10:00+00:00
+[2026-04-14T11:10:34.317+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.347 seconds
+[2026-04-14T11:11:04.992+0000] {processor.py:161} INFO - Started process (PID=123) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:11:04.994+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:11:04.997+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:04.996+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:11:05.008+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:11:05.041+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:05.040+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:11:05.087+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:05.087+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:10:00+00:00, run_after=2026-04-14 11:11:00+00:00
+[2026-04-14T11:11:05.121+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.135 seconds
+[2026-04-14T11:11:35.379+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:11:35.380+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:11:35.382+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:35.382+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:11:35.394+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:11:35.428+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:35.428+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:11:35.465+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:35.464+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:10:00+00:00, run_after=2026-04-14 11:11:00+00:00
+[2026-04-14T11:11:35.493+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.120 seconds
+[2026-04-14T11:12:05.910+0000] {processor.py:161} INFO - Started process (PID=268) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:12:05.912+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:12:05.914+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:05.914+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:12:05.926+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:12:05.961+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:05.961+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:12:06.002+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:06.002+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:11:00+00:00, run_after=2026-04-14 11:12:00+00:00
+[2026-04-14T11:12:06.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.127 seconds
+[2026-04-14T11:12:36.941+0000] {processor.py:161} INFO - Started process (PID=341) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:12:36.942+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:12:36.945+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:36.945+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:12:36.957+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:12:36.991+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:36.991+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:12:37.039+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:37.039+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:11:00+00:00, run_after=2026-04-14 11:12:00+00:00
+[2026-04-14T11:12:37.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.142 seconds
+[2026-04-14T11:13:07.290+0000] {processor.py:161} INFO - Started process (PID=413) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:13:07.292+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:13:07.295+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:07.294+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:13:07.306+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:13:07.347+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:07.347+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:13:07.395+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:07.394+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:12:00+00:00, run_after=2026-04-14 11:13:00+00:00
+[2026-04-14T11:13:07.428+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.145 seconds
+[2026-04-14T11:13:37.541+0000] {processor.py:161} INFO - Started process (PID=485) to work on /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:13:37.542+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minutes_dag.py for tasks to queue
+[2026-04-14T11:13:37.545+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:37.544+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:13:37.555+0000] {processor.py:840} INFO - DAG(s) 'minutely_dag_without_catchup' retrieved from /opt/airflow/dags/minutes_dag.py
+[2026-04-14T11:13:37.589+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:37.589+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:13:37.634+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:37.634+0000] {dag.py:3823} INFO - Setting next_dagrun for minutely_dag_without_catchup to 2026-04-14 11:12:00+00:00, run_after=2026-04-14 11:13:00+00:00
+[2026-04-14T11:13:37.677+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minutes_dag.py took 0.142 seconds

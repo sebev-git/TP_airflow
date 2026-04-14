@@ -1,0 +1,49 @@
+[2026-04-14T11:10:35.972+0000] {processor.py:161} INFO - Started process (PID=61) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:10:35.973+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:10:35.976+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:10:35.975+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:10:35.991+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:10:36.036+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:10:36.036+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:10:36.062+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:10:36.061+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:10:36.096+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.130 seconds
+[2026-04-14T11:11:06.948+0000] {processor.py:161} INFO - Started process (PID=134) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:11:06.951+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:11:06.954+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:06.953+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:11:06.965+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:11:07.003+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:07.003+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:11:07.024+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:07.024+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:11:07.056+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.114 seconds
+[2026-04-14T11:11:37.202+0000] {processor.py:161} INFO - Started process (PID=207) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:11:37.203+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:11:37.206+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:37.205+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:11:37.216+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:11:37.252+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:37.252+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:11:37.272+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:11:37.272+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:11:37.303+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.106 seconds
+[2026-04-14T11:12:07.913+0000] {processor.py:161} INFO - Started process (PID=279) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:12:07.915+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:12:07.917+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:07.917+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:12:07.927+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:12:07.962+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:07.961+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:12:07.981+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:07.980+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:12:08.010+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.102 seconds
+[2026-04-14T11:12:38.885+0000] {processor.py:161} INFO - Started process (PID=352) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:12:38.886+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:12:38.889+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:38.888+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:12:38.898+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:12:38.943+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:38.943+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:12:38.969+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:12:38.968+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:12:39.002+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.122 seconds
+[2026-04-14T11:13:09.139+0000] {processor.py:161} INFO - Started process (PID=424) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:13:09.141+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:13:09.144+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:09.143+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:13:09.156+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:13:09.192+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:09.192+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:13:09.213+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:09.212+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:13:09.245+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.112 seconds
+[2026-04-14T11:13:39.556+0000] {processor.py:161} INFO - Started process (PID=496) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:13:39.557+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-04-14T11:13:39.560+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:39.559+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:13:39.570+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-04-14T11:13:39.619+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:39.619+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-04-14T11:13:39.644+0000] {logging_mixin.py:188} INFO - [2026-04-14T11:13:39.644+0000] {dag.py:3823} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-04-14T11:13:39.680+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.131 seconds
